@@ -248,7 +248,7 @@ The API generates the following output maps:
 | `api_healthy_vegetation_mask.png` | Binary healthy vegetation mask          |
 
 The `api_condition_map.png` file is the main visual summary of the analysis. It combines greenness, moisture, and soil-adjusted vegetation signals into one final vegetation condition map.
-
+- Saves numerical analysis summary as `results/metrics/api_analysis_summary.json`
 ---
 
 ## Project Structure
